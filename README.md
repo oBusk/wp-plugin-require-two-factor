@@ -16,6 +16,8 @@ Originally based on [this WordPress.org support thread](https://wordpress.org/su
 - [Bedrock](https://roots.io/bedrock/) or another Composer-managed WordPress setup with [`composer/installers`](https://github.com/composer/installers) (handles the `wordpress-muplugin` install type)
 - Bedrock's [mu-plugin autoloader](https://github.com/roots/bedrock-autoloader) or equivalent (WordPress only auto-loads `.php` files directly in `mu-plugins/`, not subdirectories)
 
+Used in production with WordPress 7.2, Two-Factor 0.17 and PHP 8.4.
+
 ## Install
 
 Add the VCS repository to your `composer.json` and require both the Two-Factor plugin and this package:
