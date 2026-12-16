@@ -17,7 +17,7 @@
     "php": ">=8.4"
   },
   "require-dev": {
-    "laravel/pint": "^1.0"
+    "laravel/pint": "^1.33"
   },
   "scripts": {
     "lint": "pint --test",
